@@ -1,0 +1,19 @@
+{
+  "id": "local.text-count",
+  "name": "Text Count",
+  "version": "1.0.0",
+  "api": 1,
+  "category": "TOOL",
+  "permissions": [
+    "script.run"
+  ],
+  "description": "统计输入文本的字符、非空白字符和行数，不联网。",
+  "contributions": [
+    {
+      "key": "count",
+      "kind": "CHAT_TOOL",
+      "invocation": "LOAD",
+      "description": "Count characters, non-whitespace characters and lines in the input string."
+    }
+  ]
+}
